@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohd Fahad Ahmed — AI Engineer & Intelligent Systems Builder</title>
+  <meta name="description" content="AI Engineer, Backend Developer & Intelligent Systems Builder from Hyderabad, India." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500&family=Crimson+Pro:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet" />
+
+  <!-- CSS Files -->
+  <link rel="stylesheet" href="../css/tokens.css" />
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/cursor.css" />
+  <link rel="stylesheet" href="../css/navbar.css" />
+  <link rel="stylesheet" href="../css/hero.css" />
+  <link rel="stylesheet" href="../css/about.css" />
+  <link rel="stylesheet" href="../css/projects.css" />
+  <link rel="stylesheet" href="../css/lab.css" />
+  <link rel="stylesheet" href="../css/achievements.css" />
+  <link rel="stylesheet" href="../css/contact.css" />
+  <link rel="stylesheet" href="../css/footer.css" />
+
+  <!-- Three.js CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+
+  <!-- ── CURSOR ─────────────────────────────────────────── -->
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
+  <div id="noise"></div>
+
+  <!-- ── MOBILE MENU ────────────────────────────────────── -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" id="mobileClose">✕</button>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#lab">The Lab</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- ── NAV ────────────────────────────────────────────── -->
+  <nav id="nav">
+    <a href="#hero" class="nav-logo">MFA<span>.dev</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#lab">The Lab</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Hire Me</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ── HERO ───────────────────────────────────────────── -->
+  <section id="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">Hyderabad, India</div>
+      <h1 class="hero-name">
+        Mohd Fahad Ahmed
+        <!-- <span class="highlight">Shams Imran</span> -->
+      </h1>
+      <div class="hero-titles">
+        <span class="hero-title-item">AI Engineer</span>
+        <span class="hero-title-sep"></span>
+        <span class="hero-title-item">Backend Developer</span>
+        <span class="hero-title-sep"></span>
+        <span class="hero-title-item">Intelligent Systems Builder</span>
+      </div>
+      <p class="hero-tagline">
+        "I build intelligent systems that merge artificial intelligence<br>with real-world applications."
+      </p>
+       <div class="hero-scroll">
+      <span class="scroll-text">Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn-primary">Explore My Work</a>
+        <a href="#lab"      class="btn-secondary">Enter The Universe</a>
+      </div>
+    </div>
+   
+  </section>
+
+  <!-- ── ABOUT ──────────────────────────────────────────── -->
+  <section id="about" class="about">
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="grid-line-h"></div>
+    <div class="section-inner">
+      <p class="section-label reveal">01 — Origin Story</p>
+      <h2 class="section-heading reveal reveal-delay-1">The Builder<br>Behind The Machine</h2>
+
+      <div class="about-grid">
+        <div class="about-left">
+          <div class="about-narrative reveal reveal-delay-2">
+            <p>It started with curiosity. Not the kind that reads textbooks — the kind that <strong>builds things at 2am</strong> and breaks them to understand why.</p>
+            <p>While others followed tutorials, Fahad was architecting <strong>real systems</strong>: RAG pipelines that understand NASA mission data, computer vision stacks that watch for threats in real time, AI that reads handwriting from medical reports.</p>
+            <p>The intersection of <strong>backend engineering and machine intelligence</strong> became his laboratory. Spring Boot microservices, TensorFlow models, Three.js universes — all instruments in the same orchestra.</p>
+            <p>Based in <strong>Hyderabad, India</strong> — building for the world.</p>
+          </div>
+          <div class="about-stats reveal reveal-delay-3">
+            <div class="stat-card"><div class="stat-number">5+</div><div class="stat-label">AI Systems Built</div></div>
+            <div class="stat-card"><div class="stat-number">∞</div><div class="stat-label">Problems to Solve</div></div>
+            <div class="stat-card"><div class="stat-number">01</div><div class="stat-label">National Winner</div></div>
+            <div class="stat-card"><div class="stat-number">3D</div><div class="stat-label">Web Experiences</div></div>
+          </div>
+        </div>
+        <div class="about-right reveal reveal-delay-2">
+          <div class="tech-stack-title">// Core Technologies</div>
+          <div class="tech-grid">
+            <div class="tech-pill">Python</div>
+            <div class="tech-pill">Java</div>
+            <div class="tech-pill">SQL</div>
+            <div class="tech-pill">Spring Boot</div>
+            <div class="tech-pill">Flask</div>
+            <div class="tech-pill">React</div>
+            <div class="tech-pill">Three.js</div>
+            <div class="tech-pill">PostgreSQL</div>
+            <div class="tech-pill">MongoDB</div>
+            <div class="tech-pill">TensorFlow</div>
+            <div class="tech-pill">OpenCV</div>
+            <div class="tech-pill">Docker</div>
+            <div class="tech-pill">LangChain</div>
+            <div class="tech-pill">PyTorch</div>
+            <div class="tech-pill">HuggingFace</div>
+            <div class="tech-pill">FastAPI</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ───────────────────────────────────────── -->
+  <section id="projects" class="projects">
+    <div class="grid-line-h"></div>
+    <div class="section-inner">
+      <p class="section-label reveal">02 — Selected Work</p>
+      <h2 class="section-heading reveal reveal-delay-1">Intelligent Systems<br>in the Wild</h2>
+
+      <div class="projects-grid">
+
+        <!-- COSMEX (featured) -->
+        <div class="project-card featured reveal">
+          <div class="project-card-glow"></div>
+          <div class="project-card-inner">
+            <p class="project-number">PROJECT_01 ///</p>
+            <h3 class="project-title">COSMEX</h3>
+            <p class="project-subtitle">AI-Powered Space Exploration Platform</p>
+            <p class="project-description">A space-tech infotainment platform combining NASA scientific data, retrieval-augmented AI, and interactive 3D visualization. Ask the universe anything — it will answer.</p>
+            <ul class="project-features">
+              <li>RAG model trained on NASA APIs &amp; mission data</li>
+              <li>Spring Boot backend with PostgreSQL JSONB storage</li>
+              <li>Three.js real-time solar system visualization</li>
+              <li>AI question answering about space missions &amp; celestial bodies</li>
+            </ul>
+            <div class="project-tech-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">LangChain</span>
+              <span class="tech-tag">Spring Boot</span>
+              <span class="tech-tag">Three.js</span>
+              <span class="tech-tag">PostgreSQL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chef Guru -->
+        <div class="project-card reveal reveal-delay-1">
+          <div class="project-card-glow"></div>
+          <div class="project-card-inner">
+            <p class="project-number">PROJECT_02 ///</p>
+            <h3 class="project-title">Chef Guru</h3>
+            <p class="project-subtitle">AI Recipe Intelligence System</p>
+            <p class="project-description">An AI cooking assistant that generates recipes based on ingredients, user preferences, and emotional context using emotion-aware NLP.</p>
+            <ul class="project-features">
+              <li>DistilBERT emotion analysis layer</li>
+              <li>RAG-based contextual recipe generation</li>
+              <li>LoRA &amp; QLoRA fine-tuning pipeline</li>
+              <li>BERTScore automated evaluation</li>
+            </ul>
+            <div class="project-tech-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Flask</span>
+              <span class="tech-tag">Transformers</span>
+              <span class="tech-tag">PostgreSQL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vigilens -->
+        <div class="project-card reveal reveal-delay-2">
+          <div class="project-card-glow"></div>
+          <div class="project-card-inner">
+            <p class="project-number">PROJECT_03 ///</p>
+            <h3 class="project-title">Vigilens</h3>
+            <p class="project-subtitle">AI Security Surveillance System</p>
+            <p class="project-description">A real-time AI-powered security system detecting suspicious activity using computer vision — winner of a national hackathon.</p>
+            <ul class="project-features">
+              <li>CNN-based object detection pipeline</li>
+              <li>OpenCV real-time video processing</li>
+              <li>Intelligent multi-tier alert system</li>
+            </ul>
+            <div class="project-tech-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">TensorFlow</span>
+              <span class="tech-tag">OpenCV</span>
+              <span class="tech-tag">Flask</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Medical OCR -->
+        <div class="project-card reveal reveal-delay-1">
+          <div class="project-card-glow"></div>
+          <div class="project-card-inner">
+            <p class="project-number">PROJECT_04 ///</p>
+            <h3 class="project-title">Medical OCR Intelligence</h3>
+            <p class="project-subtitle">Clinical Document Understanding</p>
+            <p class="project-description">An AI pipeline extracting structured medical data from diagnostic reports, transforming unstructured clinical text into actionable JSON output.</p>
+            <ul class="project-features">
+              <li>Donut document understanding model</li>
+              <li>Tesseract fallback OCR integration</li>
+              <li>Dynamic report template detection</li>
+              <li>Structured JSON output pipeline</li>
+            </ul>
+            <div class="project-tech-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Donut</span>
+              <span class="tech-tag">Tesseract</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- AutoAttend -->
+        <div class="project-card reveal reveal-delay-2">
+          <div class="project-card-glow"></div>
+          <div class="project-card-inner">
+            <p class="project-number">PROJECT_05 ///</p>
+            <h3 class="project-title">AutoAttend</h3>
+            <p class="project-subtitle">Face Recognition Attendance System</p>
+            <p class="project-description">Face-recognition-based attendance automation that operates robustly across varied lighting conditions in real-time environments.</p>
+            <ul class="project-features">
+              <li>Real-time face detection &amp; recognition</li>
+              <li>Automated attendance logging system</li>
+              <li>Advanced lighting compensation algorithms</li>
+            </ul>
+            <div class="project-tech-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">OpenCV</span>
+              <span class="tech-tag">Face Recognition</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── THE LAB ─────────────────────────────────────────── -->
+  <section id="lab" class="lab">
+    <div class="grid-line-h"></div>
+    <div class="section-inner">
+      <p class="section-label reveal">03 — Interactive Experiments</p>
+      <h2 class="section-heading reveal reveal-delay-1">The Lab</h2>
+      <p class="lab-intro reveal reveal-delay-2">Experimental modules. Live interactions. Play, explore, break things.</p>
+
+      <div class="lab-grid">
+
+        <!-- AI Chat -->
+        <div class="lab-module reveal reveal-delay-1">
+          <div class="lab-module-header">
+            <div class="lab-dot dot-gold"></div>
+            <span class="lab-module-title">AI.chat // Fahad's RAG</span>
+          </div>
+          <div class="lab-module-body">
+            <div class="chat-messages" id="chatMessages">
+              <div class="chat-msg bot">Hello! I'm Fahad's AI assistant. Ask me about his projects, skills, or anything about AI systems. 🚀</div>
+            </div>
+            <div class="chat-input-row">
+              <input type="text" class="chat-input" id="chatInput" placeholder="Ask anything about Fahad..." />
+              <button class="chat-send" id="chatSend">SEND</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Solar Explorer -->
+        <div class="lab-module reveal reveal-delay-2">
+          <div class="lab-module-header">
+            <div class="lab-dot dot-cyan"></div>
+            <span class="lab-module-title">Solar.explorer // Three.js</span>
+          </div>
+          <div class="lab-module-body lab-no-pad">
+            <canvas id="mini-solar"></canvas>
+            <p class="solar-hint">Move mouse over canvas to interact</p>
+          </div>
+        </div>
+
+        <!-- Game -->
+        <div class="lab-module reveal reveal-delay-3">
+          <div class="lab-module-header">
+            <div class="lab-dot dot-teal"></div>
+            <span class="lab-module-title">Asteroid.dodge // JS Game</span>
+          </div>
+          <div class="lab-module-body">
+            <canvas class="game-canvas" id="game-canvas"></canvas>
+            <div class="game-hud">
+              <span id="scoreDisplay">SCORE: 0</span>
+              <span id="livesDisplay">LIVES: ♥♥♥</span>
+              <h6>hold ⬆️(up) to play</h6>
+            </div>
+            <button class="game-btn" id="gameBtn">START MISSION</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ACHIEVEMENTS ───────────────────────────────────── -->
+  <section id="achievements" class="achievements">
+    <div class="grid-line-h"></div>
+    <div class="section-inner">
+      <p class="section-label reveal">04 — Recognition</p>
+      <h2 class="section-heading reveal reveal-delay-1">Milestones &amp;<br>Achievements</h2>
+      <div class="achievements-grid">
+        <div class="achievement-card reveal reveal-delay-1">
+          <span class="achievement-icon">🏆</span>
+          <h3 class="achievement-title">National Hackathon Champion</h3>
+          <p class="achievement-desc">Built Vigilens — an AI-powered real-time security surveillance system — and won at the national level against hundreds of competing teams.</p>
+          <span class="achievement-badge">🥇 First Place</span>
+        </div>
+        <div class="achievement-card reveal reveal-delay-2">
+          <span class="achievement-icon">⚽</span>
+          <h3 class="achievement-title">State Football Champion</h3>
+          <p class="achievement-desc">State-level football championship winner — demonstrating the same strategic thinking, discipline, and teamwork that drives engineering excellence.</p>
+          <span class="achievement-badge">🏅 State Level</span>
+        </div>
+        <div class="achievement-card reveal reveal-delay-3">
+          <span class="achievement-icon">🧠</span>
+          <h3 class="achievement-title">AI Systems Builder</h3>
+          <p class="achievement-desc">Built production-grade AI systems across computer vision, NLP, RAG, and 3D web — spanning industries from healthcare to space exploration.</p>
+          <span class="achievement-badge">✦ Full Stack AI</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ────────────────────────────────────────── -->
+  <section id="contact" class="contact">
+    <div class="grid-line-h"></div>
+    <div class="section-inner">
+      <p class="section-label reveal">05 — Get In Touch</p>
+      <h2 class="section-heading reveal reveal-delay-1">Let's Build<br>Something Intelligent</h2>
+      <div class="contact-grid">
+        <div class="contact-info reveal reveal-delay-2">
+          <h3>Open to Opportunities</h3>
+          <p>Whether it's an AI role, backend systems work, or an ambitious project that needs an intelligent systems builder — I'm listening.</p>
+          <div class="contact-links">
+            <a href="https://github.com/" target="_blank" class="contact-link">
+              <span class="contact-link-icon">⌨</span>
+              <span>github.com/fahad-ahmed</span>
+            </a>
+            <a href="https://linkedin.com/" target="_blank" class="contact-link">
+              <span class="contact-link-icon">◈</span>
+              <span>linkedin.com/in/fahad-ahmed</span>
+            </a>
+            <a href="mailto:fahad@example.com" class="contact-link">
+              <span class="contact-link-icon">✉</span>
+              <span>fahad@example.com</span>
+            </a>
+            <div class="contact-link no-hover">
+              <span class="contact-link-icon">📍</span>
+              <span>Hyderabad, Telangana, India</span>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal reveal-delay-3">
+          <div class="form-group">
+            <label class="form-label">Name</label>
+            <input type="text" class="form-input" id="formName" placeholder="Your full name" />
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-input" id="formEmail" placeholder="your@email.com" />
+          </div>
+          <div class="form-group">
+            <label class="form-label">Message</label>
+            <textarea class="form-textarea" id="formMessage" placeholder="Tell me about your project or opportunity..."></textarea>
+          </div>
+          <button class="form-submit" id="formSubmit">TRANSMIT MESSAGE →</button>
+          <p class="form-feedback" id="formFeedback"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ─────────────────────────────────────────── -->
+  <footer class="footer">
+    <p class="footer-text">© 2025 Mohd Fahad Ahmed — Built with <a href="#">Three.js</a>, vanilla passion &amp; late nights in Hyderabad.</p>
+    <p class="footer-text"><a href="#hero">↑ Back to orbit</a></p>
+  </footer>
+
+  <!-- JS Files (order matters) -->
+  <script src="../js/cursor.js"></script>
+  <script src="../js/navbar.js"></script>
+  <script src="../js/reveal.js"></script>
+  <script src="../js/hero-solar.js"></script>
+  <script src="../js/mini-solar.js"></script>
+  <script src="../js/game.js"></script>
+  <script src="../js/chat.js"></script>
+  <script src="../js/contact.js"></script>
+
+</body>
+</html>

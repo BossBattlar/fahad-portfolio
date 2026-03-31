@@ -1,0 +1,78 @@
+/* ============================================================
+   achievements.css — Milestones & Achievements Section
+============================================================ */
+
+.achievements {
+  position: relative;
+  background: var(--space-black);
+  padding: var(--space-8) 0;
+}
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-4);
+  margin-top: var(--space-6);
+}
+
+.achievement-card {
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(255,255,255,0.06);
+  padding: var(--space-5);
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.4s var(--ease-spring), border-color 0.3s;
+}
+.achievement-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--solar-gold), transparent);
+  transform: scaleX(0);
+  transition: transform 0.5s var(--ease-silk);
+}
+.achievement-card:hover::before { transform: scaleX(1); }
+.achievement-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(244,180,0,0.2);
+}
+
+.achievement-icon {
+  font-size: 2.618rem;
+  display: block;
+  margin-bottom: var(--space-4);
+}
+.achievement-title {
+  font-family: 'Syne', sans-serif;
+  font-size: var(--text-md);
+  font-weight: 700;
+  color: var(--stellar-white);
+  margin-bottom: var(--space-2);
+}
+.achievement-desc {
+  font-family: 'Crimson Pro', serif;
+  font-size: var(--text-md);
+  font-weight: 300;
+  color: var(--cool-grey);
+  line-height: 1.6;
+}
+.achievement-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: var(--text-xs);
+  color: var(--solar-gold);
+  background: rgba(244,180,0,0.08);
+  border: 1px solid rgba(244,180,0,0.2);
+  padding: var(--space-1) var(--space-3);
+  margin-top: var(--space-3);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 768px) {
+  .achievements-grid { grid-template-columns: 1fr; }
+}

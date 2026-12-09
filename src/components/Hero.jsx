@@ -50,17 +50,6 @@ export default function Hero({ ready, onExploreWork, onOpenResume }) {
       {/* Layer 1: Untouched Three.js 3D Golden Ratio model */}
       <HeroCanvas />
 
-      {/* Layer 2: Giant Warm Stone name sitting behind the figures' heads */}
-      <div className="hero__masthead" aria-hidden="true">
-        <div className="hero__masthead-inner container">
-          <div className="hero__masthead-meta hero__reveal">
-            <span className="mono-label">MOHD</span>
-            <span className="mono-label">AHMED</span>
-          </div>
-          <div className="hero__masthead-word hero__reveal">FAHAD</div>
-        </div>
-      </div>
-
       {/* Layer 3: Foreground figures & heads overlapping in front of the name */}
       <img
         src="/paintings/hero-last-supper-fg.png"
@@ -77,45 +66,52 @@ export default function Hero({ ready, onExploreWork, onOpenResume }) {
         {PROFILE.name} — {PROFILE.roles.join(', ')}
       </h1>
 
-      {/* Layer 4: Foreground HUD & bottom CTAs */}
-      <div className="hero__content container">
-        <div className="hero__hud">
-          <div className="hero__hud-item mono-label">
-            <span className="hero__dot" aria-hidden="true" />
-            CH. 01 / 06 — PORTFOLIO EDITION
-          </div>
-          <div className="hero__hud-item mono-label">{PROFILE.coordinates}</div>
-          <div className="hero__hud-item mono-label">NGIT · OSMANIA TOP 11%</div>
+      {/* Flow Layer: HUD (z:5) -> Masthead (z:2, behind figures) -> Bottom CTAs (z:5) */}
+      <div className="hero__hud container">
+        <div className="hero__hud-item mono-label">
+          <span className="hero__dot" aria-hidden="true" />
+          CH. 01 / 06 — PORTFOLIO EDITION
+        </div>
+        <div className="hero__hud-item mono-label">{PROFILE.coordinates}</div>
+        <div className="hero__hud-item mono-label">NGIT · OSMANIA TOP 11%</div>
+      </div>
+
+      <div className="hero__masthead container" aria-hidden="true">
+        <div className="hero__masthead-meta hero__reveal">
+          <span className="mono-label">BACKEND ARCHITECTURE</span>
+          <span className="hero__masthead-surname">MOHD · AHMED</span>
+          <span className="mono-label">APPLIED AI &amp; ML</span>
+        </div>
+        <div className="hero__masthead-word hero__reveal">FAHAD</div>
+      </div>
+
+      <div className="hero__bottom container">
+        <div className="hero__bottom-left hero__reveal">
+          <p className="hero__roles mono-label">
+            {PROFILE.roles.join('  /  ')} · TECH LEAD @ ASTRA
+          </p>
+          <p className="hero__summary">{PROFILE.summary}</p>
         </div>
 
-        <div className="hero__bottom">
-          <div className="hero__bottom-left hero__reveal">
-            <p className="hero__roles mono-label">
-              {PROFILE.roles.join('  /  ')} · TECH LEAD @ ASTRA
-            </p>
-            <p className="hero__summary">{PROFILE.summary}</p>
-          </div>
+        <div className="hero__cta-group hero__reveal">
+          <button
+            type="button"
+            className="btn-primary"
+            onClick={onExploreWork}
+            data-cursor="EXPLORE"
+          >
+            <span>Explore Selected Work</span>
+            <span className="btn-primary__arrow" aria-hidden="true">↓</span>
+          </button>
 
-          <div className="hero__cta-group hero__reveal">
-            <button
-              type="button"
-              className="btn-primary"
-              onClick={onExploreWork}
-              data-cursor="EXPLORE"
-            >
-              <span>Explore Selected Work</span>
-              <span className="btn-primary__arrow" aria-hidden="true">↓</span>
-            </button>
-
-            <button
-              type="button"
-              className="btn-secondary mono-label"
-              onClick={onOpenResume}
-              data-cursor="OPEN"
-            >
-              View Resume Sheet ↗
-            </button>
-          </div>
+          <button
+            type="button"
+            className="btn-secondary mono-label"
+            onClick={onOpenResume}
+            data-cursor="OPEN"
+          >
+            View Resume Sheet ↗
+          </button>
         </div>
       </div>
 

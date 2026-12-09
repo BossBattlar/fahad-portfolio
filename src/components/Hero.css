@@ -4,27 +4,47 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  padding-top: 4.85rem;
+  padding-top: 5.1rem;
   padding-bottom: var(--space-md);
   background-color: var(--color-forest);
   overflow: hidden;
   border-bottom: 1px solid var(--color-forest-border);
 }
 
-/* Layer 2: Giant masthead behind the painting's foreground heads */
-.hero__masthead {
-  position: absolute;
-  inset: 0;
-  z-index: 2;
-  pointer-events: none;
+/* Layer 5: Top HUD bar in normal flow */
+.hero__hud {
+  position: relative;
+  z-index: 5;
   display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
-  padding-top: clamp(5.6rem, 15vh, 22.5rem);
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.65rem 1.5rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--color-forest-border);
+  color: var(--color-olive-bright);
 }
 
-.hero__masthead-inner {
-  width: 100%;
+.hero__hud-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.hero__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--color-brass);
+}
+
+/* Layer 2: Giant masthead in normal flow below HUD, tucked behind foreground heads (z:3) */
+.hero__masthead {
+  position: relative;
+  z-index: 2;
+  pointer-events: none;
+  margin-top: clamp(1rem, 2.5vh, 2rem);
+  margin-bottom: auto;
 }
 
 .hero__masthead-meta {
@@ -32,12 +52,12 @@
   justify-content: space-between;
   align-items: center;
   gap: 1rem;
-  margin-bottom: 0.35rem;
+  margin-bottom: 0.4rem;
   color: var(--color-brass);
 }
 
 .hero__masthead-meta .mono-label {
- font-size: clamp(0.8rem, 1.2vw, 1rem);
+  font-size: clamp(0.56rem, 0.9vw, 0.72rem);
   letter-spacing: 0.16em;
   color: var(--color-stone-muted);
 }
@@ -54,8 +74,8 @@
 .hero__masthead-word {
   font-family: 'Anton', var(--font-display);
   font-weight: 400;
-  font-size: clamp(5.2rem, 25vw, 22.5rem);
-  line-height: 0.82;
+  font-size: clamp(4.8rem, 21vw, 20rem);
+  line-height: 0.84;
   letter-spacing: -0.01em;
   color: var(--color-stone);
   text-transform: uppercase;
@@ -95,46 +115,15 @@
   );
 }
 
-/* Layer 5: Interactive HUD & bottom CTAs */
-.hero__content {
+/* Layer 5: Bottom summary & CTAs */
+.hero__bottom {
   position: relative;
   z-index: 5;
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: var(--space-lg);
-}
-
-.hero__hud {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 0.75rem 1.5rem;
-  padding-top: 0.55rem;
-  border-top: 1px solid var(--color-forest-border);
-  color: var(--color-olive-bright);
-}
-
-.hero__hud-item {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.55rem;
-}
-
-.hero__dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background-color: var(--color-brass);
-}
-
-.hero__bottom {
   display: grid;
   grid-template-columns: 1fr;
   gap: var(--space-md);
   align-items: end;
+  padding-top: var(--space-md);
   padding-bottom: var(--space-sm);
 }
 
@@ -228,7 +217,7 @@
 
 @media (max-width: 600px) {
   .hero__masthead {
-    padding-top: 8.5rem;
+    margin-top: 1.5rem;
   }
   .hero__masthead-meta .mono-label {
     display: none;

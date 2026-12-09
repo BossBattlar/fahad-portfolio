@@ -1,0 +1,126 @@
+.about-section {
+  position: relative;
+  overflow: hidden;
+  padding-block: var(--space-2xl);
+  background-color: var(--bg-editorial-light);
+  color: var(--text-on-light);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.about-section .container {
+  position: relative;
+  z-index: 2;
+}
+
+.about-section__title {
+  margin-top: 0.65rem;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2.1rem, 4.8vw, 3.9rem);
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  color: var(--color-forest);
+}
+
+.about-section__title .display-serif {
+  color: var(--color-olive-deep);
+  font-size: 1.12em;
+}
+
+.about-section__loc {
+  color: var(--color-olive-deep);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-xl);
+}
+
+.about-manifesto {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.35rem, 2.3vw, 1.95rem);
+  line-height: 1.28;
+  letter-spacing: -0.02em;
+  color: var(--color-forest);
+  margin-bottom: var(--space-lg);
+}
+
+.about-highlights {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  border-top: 1px solid var(--border-light);
+  border-left: 1px solid var(--border-light);
+}
+
+.about-highlight {
+  padding: 1.15rem;
+  border-right: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.about-highlight__label {
+  font-size: 0.64rem;
+  color: var(--color-olive-deep);
+}
+
+.about-highlight__val {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.25rem;
+  color: var(--color-forest);
+}
+
+.about-highlight__detail {
+  font-size: 0.84rem;
+  color: var(--color-olive-deep);
+}
+
+.about-grid__story {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.about-story__para {
+  font-size: 1.03rem;
+  line-height: 1.72;
+  color: #21322a;
+}
+
+.about-principle {
+  margin-top: 0.5rem;
+  padding: 1.25rem 1.4rem;
+  background-color: var(--color-stone-warm);
+  border-left: 3px solid var(--color-forest);
+}
+
+.about-principle__tag {
+  display: block;
+  color: var(--color-olive-deep);
+  margin-bottom: 0.45rem;
+}
+
+.about-principle p {
+  font-size: 0.94rem;
+  line-height: 1.65;
+  color: var(--color-forest);
+}
+
+@media (min-width: 960px) {
+  .about-grid {
+    grid-template-columns: 1fr 1.18fr;
+    gap: var(--space-2xl);
+    align-items: start;
+  }
+}
+
+@media (max-width: 520px) {
+  .about-highlights {
+    grid-template-columns: 1fr;
+  }
+}

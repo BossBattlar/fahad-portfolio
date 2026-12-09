@@ -1,0 +1,232 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 80;
+  padding-block: 1.1rem;
+  transition: background-color 0.35s ease, border-color 0.35s ease, padding 0.35s ease;
+  border-bottom: 1px solid transparent;
+}
+
+.navbar.is-scrolled {
+  background-color: rgba(17, 28, 23, 0.88);
+  backdrop-filter: blur(10px);
+  border-bottom-color: var(--color-forest-border);
+  padding-block: 0.85rem;
+}
+
+.navbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.navbar__brand {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.navbar__mark {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--color-brass);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  color: var(--color-brass);
+}
+
+.navbar__meta {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.navbar__name {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 0.84rem;
+  letter-spacing: 0.02em;
+  color: var(--color-stone);
+}
+
+.navbar__time {
+  font-size: 0.64rem;
+  color: var(--color-olive-bright);
+  margin-top: 2px;
+}
+
+.navbar__links {
+  display: none;
+  align-items: center;
+  gap: 1.85rem;
+}
+
+.navbar__link {
+  position: relative;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.38rem;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--color-stone-muted);
+  transition: color 0.25s ease;
+}
+
+.navbar__link-idx {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  color: var(--color-olive-bright);
+}
+
+.navbar__link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -5px;
+  height: 1px;
+  background-color: var(--color-brass);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s var(--ease-editorial);
+}
+
+.navbar__link:hover,
+.navbar__link.is-active {
+  color: var(--color-stone);
+}
+
+.navbar__link.is-active::after,
+.navbar__link:hover::after {
+  transform: scaleX(1);
+}
+
+.navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.navbar__resume-btn {
+  padding: 0.5rem 0.95rem;
+  border: 1px solid var(--color-brass);
+  color: var(--color-brass);
+  font-size: 0.7rem;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.navbar__resume-btn:hover {
+  background-color: var(--color-brass);
+  color: var(--color-forest);
+}
+
+.navbar__burger {
+  padding: 0.5rem 0.8rem;
+  border: 1px solid var(--color-forest-border);
+  color: var(--color-stone);
+  font-size: 0.7rem;
+}
+
+.mobile-drawer {
+  position: fixed;
+  inset: 0;
+  z-index: 75;
+  background-color: var(--color-forest);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 6.5rem var(--gutter) var(--space-lg);
+}
+
+.mobile-drawer__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.mobile-drawer__link {
+  display: flex;
+  align-items: baseline;
+  gap: 1.2rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 7vw, 2.8rem);
+  font-weight: 700;
+  color: var(--color-stone-muted);
+  border-bottom: 1px solid var(--color-forest-border);
+  padding-bottom: 0.65rem;
+}
+
+.mobile-drawer__link.is-active {
+  color: var(--color-brass);
+}
+
+.mobile-drawer__footer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  color: var(--color-olive-bright);
+}
+
+.chapter-rail {
+  position: fixed;
+  right: 1.35rem;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 70;
+  display: none;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.chapter-rail__item {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.45rem;
+  opacity: 0.45;
+  transition: opacity 0.25s ease;
+}
+
+.chapter-rail__item:hover,
+.chapter-rail__item.is-active {
+  opacity: 1;
+}
+
+.chapter-rail__tick {
+  width: 12px;
+  height: 1px;
+  background-color: var(--color-stone-muted);
+  transition: width 0.25s var(--ease-editorial), background-color 0.25s ease;
+}
+
+.chapter-rail__item.is-active .chapter-rail__tick {
+  width: 24px;
+  background-color: var(--color-brass);
+}
+
+.chapter-rail__code {
+  font-size: 0.6rem;
+  color: var(--color-brass);
+}
+
+@media (min-width: 960px) {
+  .navbar__links {
+    display: flex;
+  }
+  .navbar__burger {
+    display: none;
+  }
+}
+
+@media (min-width: 1240px) {
+  .chapter-rail {
+    display: flex;
+  }
+}

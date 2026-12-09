@@ -1,0 +1,134 @@
+.timeline-section {
+  position: relative;
+  overflow: hidden;
+  padding-block: var(--space-2xl);
+  background-color: var(--color-forest);
+  border-bottom: 1px solid var(--color-forest-border);
+}
+
+.timeline-section .container {
+  position: relative;
+  z-index: 2;
+}
+
+.timeline-section__title {
+  margin-top: 0.65rem;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2.1rem, 4.8vw, 3.9rem);
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  color: var(--color-stone);
+}
+
+.timeline-section__title .display-serif {
+  color: var(--color-brass);
+  font-size: 1.12em;
+}
+
+.timeline-section__note {
+  color: var(--color-olive-bright);
+}
+
+.timeline-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.timeline-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+  padding-block: var(--space-lg);
+  border-bottom: 1px solid var(--color-forest-border);
+  transition: border-color 0.3s ease;
+}
+
+.timeline-row:first-child {
+  border-top: 1px solid var(--color-forest-border);
+}
+
+.timeline-row:hover {
+  border-bottom-color: var(--color-brass);
+}
+
+.timeline-row__left {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.timeline-row__type {
+  color: var(--color-brass);
+}
+
+.timeline-row__period {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--color-stone);
+  margin-top: 0.25rem;
+}
+
+.timeline-row__subperiod {
+  font-size: 0.66rem;
+  color: var(--color-olive-bright);
+}
+
+.timeline-row__loc {
+  font-size: 0.66rem;
+  color: var(--color-stone-muted);
+}
+
+.timeline-row__org {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.45rem, 2.5vw, 2.05rem);
+  letter-spacing: -0.02em;
+  color: var(--color-stone);
+}
+
+.timeline-row__role {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.32rem;
+  color: var(--color-brass-soft);
+  margin-top: 0.15rem;
+  margin-bottom: 1rem;
+}
+
+.timeline-row__highlights {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-bottom: 1.2rem;
+}
+
+.timeline-row__highlights li {
+  position: relative;
+  padding-left: 1.15rem;
+  font-size: 0.96rem;
+  color: var(--color-stone-muted);
+  line-height: 1.65;
+}
+
+.timeline-row__highlights li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--color-brass);
+}
+
+.timeline-row__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+@media (min-width: 860px) {
+  .timeline-row {
+    grid-template-columns: 0.618fr 1fr;
+    gap: var(--space-xl);
+  }
+}

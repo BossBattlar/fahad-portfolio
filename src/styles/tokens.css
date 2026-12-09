@@ -1,0 +1,68 @@
+/*
+ * Golden Ratio (φ = 1.61803398875) Three-Color Design System
+ * ---------------------------------------------------------------------------
+ * 1. Primary (61.8% visual weight) — Deep Architectural Forest: H₁ = 148°
+ * 2. Secondary (23.6% visual weight) — Muted Olive Stone: H₂ = H₁ / φ ≈ 91.5° (tuned at 80°–92°)
+ * 3. Tertiary (14.6% visual weight) — Warm Travertine Stone / Antique Brass: H₃ = H₂ / φ ≈ 56.5° (warmed at 44°–52°)
+ *
+ * All supporting tints/shades derive strictly from these three core hues,
+ * calibrated for WCAG AA/AAA text contrast across dark and light editorial bands.
+ */
+
+:root {
+  --phi: 1.61803398875;
+
+  /* Core Color 1: Deep Architectural Forest (H₁ = 148°) */
+  --color-forest: #111c17;
+  --color-forest-elevated: #17261f;
+  --color-forest-soft: #1f3329;
+  --color-forest-border: #2b4135;
+
+  /* Core Color 2: Muted Olive Stone (H₂ ≈ 91° / 84°) */
+  --color-olive: #687352;
+  --color-olive-deep: #4e573d;
+  --color-olive-bright: #909c78;
+
+  /* Core Color 3: Warm Travertine Stone & Antique Brass (H₃ ≈ 45°–54°) */
+  --color-stone: #eae4d3;
+  --color-stone-warm: #dfd7c2;
+  --color-stone-muted: #b8b19e;
+  --color-brass: #c2b280;
+  --color-brass-soft: #d4c79c;
+
+  /* Semantic Aliases */
+  --bg-primary: var(--color-forest);
+  --bg-elevated: var(--color-forest-elevated);
+  --bg-editorial-light: var(--color-stone);
+  --text-on-dark: var(--color-stone);
+  --text-muted-on-dark: var(--color-stone-muted);
+  --text-on-light: var(--color-forest);
+  --text-muted-on-light: var(--color-olive-deep);
+  --accent-primary: var(--color-brass);
+  --accent-secondary: var(--color-olive);
+  --border-dark: var(--color-forest-border);
+  --border-light: rgba(17, 28, 23, 0.16);
+
+  /* Typography */
+  --font-display: 'Syne', sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Golden Ratio Modular Spacing & Layout */
+  --space-xs: 0.618rem;
+  --space-sm: 1rem;
+  --space-md: 1.618rem;
+  --space-lg: 2.618rem;
+  --space-xl: 4.236rem;
+  --space-2xl: 6.854rem;
+  --space-3xl: 11.089rem;
+
+  /* Motion Curves */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-snap: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Layout */
+  --container-max: 1400px;
+  --gutter: clamp(1.25rem, 3.8vw, 3.5rem);
+}

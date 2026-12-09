@@ -1,0 +1,140 @@
+.resume-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 130;
+  background-color: rgba(11, 18, 15, 0.85);
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  padding: 2rem 1rem;
+}
+
+.resume-sheet {
+  width: min(860px, 100%);
+  background-color: var(--color-stone);
+  color: var(--color-forest);
+  border: 1px solid var(--color-brass);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+
+.resume-sheet__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.5rem;
+  background-color: var(--color-forest);
+  color: var(--color-stone);
+  border-bottom: 1px solid var(--color-brass);
+}
+
+.resume-sheet__actions {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.resume-btn-print {
+  padding: 0.45rem 0.9rem;
+  background-color: var(--color-brass);
+  color: var(--color-forest);
+  font-weight: 600;
+}
+
+.resume-btn-close {
+  padding: 0.45rem 0.8rem;
+  border: 1px solid var(--color-forest-border);
+  color: var(--color-stone);
+}
+
+.resume-document {
+  padding: 2.2rem 2.4rem;
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+.resume-doc__header {
+  text-align: center;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--color-forest);
+  margin-bottom: 1.25rem;
+}
+
+.resume-doc__header h1 {
+  font-family: var(--font-display);
+  font-size: 1.7rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+}
+
+.resume-doc__contact,
+.resume-doc__links {
+  font-size: 0.84rem;
+  color: #26362e;
+}
+
+.resume-doc__section {
+  margin-bottom: 1.25rem;
+}
+
+.resume-doc__section h2 {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border-bottom: 1px solid rgba(17, 28, 23, 0.25);
+  padding-bottom: 0.25rem;
+  margin-bottom: 0.65rem;
+}
+
+.resume-doc__entry {
+  margin-bottom: 0.85rem;
+}
+
+.resume-doc__entry-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.resume-doc__tech {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--color-olive-deep);
+  margin-bottom: 0.25rem;
+}
+
+.resume-doc__entry ul {
+  padding-left: 1.15rem;
+  margin-top: 0.25rem;
+}
+
+.resume-doc__skills {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+@media print {
+  .resume-backdrop {
+    position: static;
+    padding: 0;
+    background: none;
+  }
+  .resume-sheet {
+    border: none;
+    box-shadow: none;
+    background: #ffffff;
+  }
+}
+
+@media (max-width: 600px) {
+  .resume-document {
+    padding: 1.4rem 1.2rem;
+  }
+}

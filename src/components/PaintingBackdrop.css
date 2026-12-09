@@ -1,0 +1,62 @@
+.painting-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.painting-backdrop__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: var(--painting-opacity, 0.26);
+  transform: scale(1.07);
+  will-change: transform;
+}
+
+.painting-backdrop--dark .painting-backdrop__img {
+  filter: url(#tritone-forest-brass) contrast(1.14) brightness(1.06);
+}
+
+.painting-backdrop--light .painting-backdrop__img {
+  filter: url(#tritone-stone-olive) contrast(1.1);
+}
+
+.painting-backdrop__scrim {
+  position: absolute;
+  inset: 0;
+}
+
+.painting-backdrop--dark .painting-backdrop__scrim {
+  background: linear-gradient(
+      180deg,
+      rgba(17, 28, 23, 0.58) 0%,
+      rgba(17, 28, 23, 0.26) 48%,
+      rgba(17, 28, 23, 0.66) 100%
+    ),
+    radial-gradient(circle at 70% 45%, transparent 18%, rgba(17, 28, 23, 0.52) 92%);
+}
+
+.painting-backdrop--light .painting-backdrop__scrim {
+  background: linear-gradient(
+    180deg,
+    rgba(234, 228, 211, 0.64) 0%,
+    rgba(234, 228, 211, 0.38) 50%,
+    rgba(234, 228, 211, 0.68) 100%
+  );
+}
+
+.painting-backdrop__credit {
+  position: absolute;
+  right: var(--gutter);
+  bottom: 0.75rem;
+  font-size: 0.56rem;
+  letter-spacing: 0.14em;
+  opacity: 0.42;
+  color: var(--color-stone-muted);
+}
+
+.painting-backdrop--light .painting-backdrop__credit {
+  color: var(--color-olive-deep);
+}

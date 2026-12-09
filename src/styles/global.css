@@ -1,0 +1,187 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  background-color: var(--bg-primary);
+  color: var(--text-on-dark);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-primary);
+  color: var(--text-on-dark);
+  line-height: 1.618;
+  overflow-x: hidden;
+  selection-background-color: var(--color-brass);
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M4 3L19 13.5L11.8 14.8L8.4 21L4 3Z' fill='%23EAE4D3' stroke='%23111C17' stroke-width='1.5' stroke-linejoin='miter'/%3E%3C/svg%3E") 4 3, auto;
+}
+
+a,
+button,
+[role='tab'],
+[data-cursor] {
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='8.5' fill='%23111C17' fill-opacity='0.55' stroke='%23C2B280' stroke-width='1.5'/%3E%3Ccircle cx='12' cy='12' r='2' fill='%23EAE4D3'/%3E%3C/svg%3E") 12 12, pointer;
+}
+
+.case-study__visual-btn {
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 28 28'%3E%3Ccircle cx='14' cy='14' r='10.5' fill='%23111C17' fill-opacity='0.7' stroke='%23C2B280' stroke-width='1.6'/%3E%3Ccircle cx='14' cy='14' r='2.5' fill='%23C2B280'/%3E%3C/svg%3E") 14 14, pointer;
+}
+
+#about,
+.resume-sheet {
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M4 3L19 13.5L11.8 14.8L8.4 21L4 3Z' fill='%23111C17' stroke='%23EAE4D3' stroke-width='1.5' stroke-linejoin='miter'/%3E%3C/svg%3E") 4 3, auto;
+}
+
+#about a,
+#about button,
+.resume-sheet a,
+.resume-sheet button {
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='8.5' fill='%23EAE4D3' fill-opacity='0.75' stroke='%23111C17' stroke-width='1.5'/%3E%3Ccircle cx='12' cy='12' r='2' fill='%23687352'/%3E%3C/svg%3E") 12 12, pointer;
+}
+
+::selection {
+  background-color: var(--color-brass);
+  color: var(--color-forest);
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--color-brass);
+  outline-offset: 3px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+/* Subtle editorial paper grain overlay */
+.grain-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 90;
+  opacity: 0.032;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.mono-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.chapter-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: var(--space-md);
+  border-bottom: 1px solid var(--border-dark);
+  margin-bottom: var(--space-xl);
+}
+
+.chapter-header--light {
+  border-bottom-color: var(--border-light);
+}
+
+.chapter-index {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-olive-bright);
+}
+
+.chapter-header--light .chapter-index {
+  color: var(--color-olive-deep);
+}
+
+.display-serif {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-forest);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-olive-deep);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brass);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Print styles for Resume Sheet */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #111c17 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}

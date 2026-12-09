@@ -1,0 +1,242 @@
+.hero {
+  position: relative;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-top: 4.85rem;
+  padding-bottom: var(--space-md);
+  background-color: var(--color-forest);
+  overflow: hidden;
+  border-bottom: 1px solid var(--color-forest-border);
+}
+
+/* Layer 2: Giant masthead behind the painting's foreground heads */
+.hero__masthead {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding-top: clamp(5.6rem, 15vh, 22.5rem);
+}
+
+.hero__masthead-inner {
+  width: 100%;
+}
+
+.hero__masthead-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.35rem;
+  color: var(--color-brass);
+}
+
+.hero__masthead-meta .mono-label {
+ font-size: clamp(0.8rem, 1.2vw, 1rem);
+  letter-spacing: 0.16em;
+  color: var(--color-stone-muted);
+}
+
+.hero__masthead-surname {
+  font-family: var(--font-serif);
+  font-size: clamp(1rem, 2vw, 1.65rem);
+  letter-spacing: 0.24em;
+  color: var(--color-stone);
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+.hero__masthead-word {
+  font-family: 'Anton', var(--font-display);
+  font-weight: 400;
+  font-size: clamp(5.2rem, 25vw, 22.5rem);
+  line-height: 0.82;
+  letter-spacing: -0.01em;
+  color: var(--color-stone);
+  text-transform: uppercase;
+  text-align: center;
+  width: 100%;
+  user-select: none;
+}
+
+/* Layer 3: Foreground apostles & heads overlapping in front of .hero__masthead */
+.hero__fg-painting {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 54%;
+  transform: scale(1.07);
+  filter: url(#tritone-forest-brass) contrast(1.16) brightness(1.06);
+  opacity: 0.92;
+  pointer-events: none;
+}
+
+/* Scrim anchored smoothly at top & bottom edges for typography contrast */
+.hero__vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgba(17, 28, 23, 0.78) 0%,
+    rgba(17, 28, 23, 0.08) 22%,
+    rgba(17, 28, 23, 0.04) 56%,
+    rgba(17, 28, 23, 0.88) 88%,
+    rgba(17, 28, 23, 0.96) 100%
+  );
+}
+
+/* Layer 5: Interactive HUD & bottom CTAs */
+.hero__content {
+  position: relative;
+  z-index: 5;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-lg);
+}
+
+.hero__hud {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+  padding-top: 0.55rem;
+  border-top: 1px solid var(--color-forest-border);
+  color: var(--color-olive-bright);
+}
+
+.hero__hud-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.hero__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--color-brass);
+}
+
+.hero__bottom {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+  align-items: end;
+  padding-bottom: var(--space-sm);
+}
+
+.hero__bottom-left {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.hero__roles {
+  color: var(--color-brass);
+  letter-spacing: 0.16em;
+}
+
+.hero__summary {
+  max-width: 58ch;
+  font-size: clamp(0.95rem, 1.25vw, 1.1rem);
+  color: var(--color-stone);
+  line-height: 1.62;
+}
+
+.hero__cta-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.95rem 1.6rem;
+  background-color: var(--color-stone);
+  color: var(--color-forest);
+  font-weight: 600;
+  font-size: 0.92rem;
+  letter-spacing: 0.01em;
+  transition: background-color 0.28s ease, transform 0.28s var(--ease-editorial);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-brass);
+  transform: translateY(-2px);
+}
+
+.btn-primary__arrow {
+  display: inline-block;
+  transition: transform 0.28s var(--ease-editorial);
+}
+
+.btn-primary:hover .btn-primary__arrow {
+  transform: translateY(3px);
+}
+
+.btn-secondary {
+  padding: 0.95rem 1.35rem;
+  border: 1px solid var(--color-brass);
+  background-color: rgba(17, 28, 23, 0.72);
+  color: var(--color-stone);
+  font-size: 0.74rem;
+  transition: border-color 0.25s ease, color 0.25s ease, background-color 0.25s ease;
+}
+
+.btn-secondary:hover {
+  background-color: var(--color-brass);
+  color: var(--color-forest);
+}
+
+.hero__scroll-strip {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--color-forest-border);
+  color: var(--color-olive-bright);
+  font-size: 0.68rem;
+}
+
+@media (min-width: 960px) {
+  .hero__bottom {
+    grid-template-columns: 1.618fr 1fr;
+    justify-items: start;
+  }
+  .hero__cta-group {
+    justify-self: end;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero__masthead {
+    padding-top: 8.5rem;
+  }
+  .hero__masthead-meta .mono-label {
+    display: none;
+  }
+  .hero__masthead-meta {
+    justify-content: center;
+  }
+  .hero__scroll-strip {
+    flex-direction: column;
+  }
+}
